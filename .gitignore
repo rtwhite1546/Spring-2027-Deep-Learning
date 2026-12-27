@@ -1,0 +1,28 @@
+# Datasets are downloaded by fetch_datasets.py (see datasets.json): never committed
+datasets/
+data/
+
+# Python environment made by setup_environment.py
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model checkpoints and weights written by the notebooks
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.safetensors
+runs/
+lightning_logs/
+
+# Student submissions (Canvas downloads): never in this public repo
+submissions*
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/

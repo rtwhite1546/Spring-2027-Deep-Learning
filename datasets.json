@@ -1,0 +1,90 @@
+{
+  "datasets": [
+    {
+      "name": "us-state-data",
+      "dest": "US_State_Data.csv",
+      "kind": "url",
+      "url": "https://raw.githubusercontent.com/rtwhite1546/Summer-2026-Deep-Learning/main/data/US_State_Data.csv",
+      "sha256": "45490273ab96e2b04d17f12e54e83def502e0e62c7fad840c78b2f08b17924e7",
+      "unpack": "none",
+      "license": "Ryan's own course file",
+      "weeks": [
+        2
+      ]
+    },
+    {
+      "name": "mnist-npz",
+      "dest": "mnist.npz",
+      "kind": "url",
+      "url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+      "unpack": "none",
+      "license": "CC BY-SA 3.0 (MNIST, LeCun et al.), Keras mirror",
+      "weeks": [
+        4,
+        5
+      ]
+    },
+    {
+      "name": "mnist",
+      "dest": "MNIST",
+      "kind": "library",
+      "unpack": "none",
+      "license": "CC BY-SA 3.0 (MNIST, LeCun et al.)",
+      "weeks": [
+        7
+      ]
+    },
+    {
+      "name": "imdb",
+      "dest": "imdb",
+      "kind": "url",
+      "url": "https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz",
+      "unpack": "tgz",
+      "archive_root": "aclImdb",
+      "license": "Large Movie Review Dataset (Maas et al. 2011), research use",
+      "weeks": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "imagenette2-160",
+      "dest": "imagenette2-160",
+      "kind": "url",
+      "url": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz",
+      "unpack": "tgz",
+      "archive_root": "imagenette2-160",
+      "license": "Apache-2.0 (fast.ai Imagenette); images from ImageNet",
+      "weeks": [
+        16
+      ]
+    },
+    {
+      "name": "imagenette2",
+      "dest": "imagenette2",
+      "kind": "url",
+      "url": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2.tgz",
+      "unpack": "tgz",
+      "archive_root": "imagenette2",
+      "license": "Apache-2.0 (fast.ai Imagenette); images from ImageNet",
+      "weeks": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "pascal-voc-2007",
+      "dest": "VOCdevkit",
+      "kind": "library",
+      "unpack": "none",
+      "license": "PASCAL VOC 2007 (Everingham et al.); Flickr images, research use",
+      "weeks": [
+        9,
+        12
+      ]
+    }
+  ]
+}
