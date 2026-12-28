@@ -4,10 +4,25 @@ Code for the course: one folder per week, each with that week's notebook.
 
 ## Setup
 
+Python 3.10 or newer. On macOS and Linux the command is `python3`; on Windows it is `py`.
+
+macOS and Linux:
+
 ```bash
-python setup_environment.py   # makes .venv/ with PyTorch for your machine (CUDA, Apple MPS or CPU)
-python fetch_datasets.py      # downloads the datasets into datasets/ (or: --week 5)
+python3 setup_environment.py   # makes .venv/ with PyTorch for your machine (CUDA, Apple MPS or CPU)
+python3 fetch_datasets.py      # downloads the datasets into datasets/ (or: --week 5)
+.venv/bin/jupyter lab          # opens JupyterLab in your browser
 ```
+
+Windows (PowerShell or Command Prompt):
+
+```bat
+py setup_environment.py
+py fetch_datasets.py
+.venv\Scripts\jupyter lab
+```
+
+Then open a week's notebook and choose the kernel **Python (Spring 2027 Deep Learning)** (in JupyterLab: Kernel, Change Kernel; in VS Code: Select Kernel at the top right).
 
 Datasets are not stored in this repository: `fetch_datasets.py` downloads them from their original sources (listed in `datasets.json`) and checks them. Notebooks read them from `../datasets/`.
 
